@@ -1,0 +1,269 @@
+fileFormatVersion: 2
+guid: f088774b484f54240814cd10e2fc7f0b
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_YM7M_Hd_NP.001
+    second: {fileID: 2100000, guid: cce84179d793d6349a3a3fac6747301d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_YM7M_Hd_NP_eye.001
+    second: {fileID: 2100000, guid: 657fef652934a9f48a603ef309736510, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: I_M7M_Ahd_Goggles_AA_001.001
+    second: {fileID: 2100000, guid: 5f6b672369c530c41be9a09977d2dd82, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: I_M7M_Ahd_Goggles_AA_001_Opaque.001
+    second: {fileID: 2100000, guid: 04a4ec0b626b3b240bb04266de57a3d2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: I_M7M_Ahd_Helmet_AA_001.001
+    second: {fileID: 2100000, guid: c3eea9993fd91c7499875fa462009991, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: I_M7M_Lo_Skipants_AA_001.001
+    second: {fileID: 2100000, guid: 29b70b6e19c8f5b45abb1ceac6916aae, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: I_M7M_Sho_Ski_AA_001.001
+    second: {fileID: 2100000, guid: 23cad1d69c0f0ae4daac6c40e8c35d3b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: I_M7M_Sho_Skiboot_AA_001.001
+    second: {fileID: 2100000, guid: 2b598f000bb741f499d43e1b81ffd1fb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: I_M7M_Up_Glove_AA_001.001
+    second: {fileID: 2100000, guid: f6adbbb6e951b0243968cb52a1e9a557, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: I_M7M_Up_Skipole_AA_001.001
+    second: {fileID: 2100000, guid: 14b22a691f515d64b8c07e900b3f1e90, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: I_M7M_Up_Skisuit_AA_001.001
+    second: {fileID: 2100000, guid: ff92b09b80b391e499b7a02affde9543, type: 2}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: BakedTexture_GRZGDGEJICALD
+    second: {fileID: 2800000, guid: c4ccc541543b96d4f9c02b2b901f5f9e, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: BakedTexture_GRZGDGEJJQLBX
+    second: {fileID: 2800000, guid: 82e1e8bbe8178c743bdcbdbe0d5af9b6, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: BakedTexture_GRZGDGEJLSJKC
+    second: {fileID: 2800000, guid: 56ad392fadf59914d83dec4d5dab1db7, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: BakedTexture_GRZGDGEJMFNNH
+    second: {fileID: 2800000, guid: a6c9f3b5bf9f2be40bd8a14b0d988a18, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: I_EyeA_Co_006
+    second: {fileID: 2800000, guid: db7f82a44b588d640b698a8a9421777f, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: I_M7M_Ahd_Goggles_AA_Nr_001
+    second: {fileID: 2800000, guid: 3ba00db8f298e60499817e6c01d8b30b, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: I_M7M_Ahd_Helmet_AA_Co_001
+    second: {fileID: 2800000, guid: b63f8c74b7adfe24eaa9d1356c762d40, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: I_M7M_Ahd_Helmet_AA_Nr_001
+    second: {fileID: 2800000, guid: 2a9e9440f90421b4aac339c9f9f13059, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: I_M7M_Lo_Skipants_AA_Co_001
+    second: {fileID: 2800000, guid: 451ae4718cd686843858ed16927bdafb, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: I_M7M_Lo_Skipants_AA_Nr_001
+    second: {fileID: 2800000, guid: ed74706405c0df244ae623d1f340f123, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: I_M7M_Sho_Ski_AA_Co_001
+    second: {fileID: 2800000, guid: 4110ba5b0427f0a4282de012198c086a, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: I_M7M_Sho_Ski_AA_Nr_001
+    second: {fileID: 2800000, guid: 40c8c00f62876604498c3cc7c06368be, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: I_M7M_Sho_Skiboot_AA_Co_001
+    second: {fileID: 2800000, guid: cdc798472705d8943b727123489f23bb, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: I_M7M_Sho_Skiboot_AA_Nr_001
+    second: {fileID: 2800000, guid: 155d13e9877b6b543908a8a07722550c, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: I_M7M_Up_Glove_AA_Co_001
+    second: {fileID: 2800000, guid: 7a6c534fe46172d428a35609a978f9d1, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: I_M7M_Up_Glove_AA_Nr_001
+    second: {fileID: 2800000, guid: b88dcce9f9aa19948b2dd68b72409fe8, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: I_M7M_Up_Skipole_AA_Co_001
+    second: {fileID: 2800000, guid: 3a8c3424cde8fab43b0b94b1ac202e13, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: I_M7M_Up_Skipole_AA_Nr_001
+    second: {fileID: 2800000, guid: 531b623ef4049684ea50ab5c01f65a85, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: I_M7M_Up_Skisuit_AA_Co_001
+    second: {fileID: 2800000, guid: 3d706d1aa545b394b91cce72bf4de6d4, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: I_M7M_Up_Skisuit_AA_Nr_001
+    second: {fileID: 2800000, guid: 836d144322a753e48b03f0af3adfd5cf, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: I_YM7M_Hd_NP_Co_001
+    second: {fileID: 2800000, guid: 27aa3b4b4f1bfdb44bddb1d88c0f5467, type: 3}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 0.05
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 0.0005
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
