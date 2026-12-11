@@ -3675,7 +3675,7 @@ MonoBehaviour:
   refreshButton: {fileID: 1242498822}
   joinButton: {fileID: 353971760}
   serverListText: {fileID: 247239824}
-  networkManager: {fileID: 0}
+  networkManager: {fileID: 318308741}
   networkDiscovery: {fileID: 318308739}
 --- !u!114 &1549499513 stripped
 MonoBehaviour:
